@@ -1,4 +1,4 @@
-![](http://i64.tinypic.com/2qxu9sm.png)
+![](http://i64.tinypic.com/r2ngk5.png)
 ![](http://i68.tinypic.com/2uqfa79.jpg)
 ![job offer](http://i66.tinypic.com/20igxv4.png)
 Welcome to the My-Profile-Zainab wiki!
